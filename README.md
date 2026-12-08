@@ -11,5 +11,5 @@
 
 ## 📊 GitHub Stats
 
-telegram : @ashkan_115
 ```
+t.me/ashkan_115
